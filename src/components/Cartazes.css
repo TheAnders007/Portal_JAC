@@ -1,0 +1,39 @@
+
+.cartazesColuna{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transform: rotate(-45deg);
+}
+
+.cartaz {
+    width: 120px;
+
+    animation: entradaCartaz 1.5s;
+}
+
+@keyframes entradaCartaz {
+    from {
+        opacity: 0;
+        transform: scale(0);
+    } to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.cartazesMural {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 80px;
+    bottom: 140px;
+    left: -200px;
+    
+}
+
+.muralContainer {
+    overflow-x: hidden;
+    background-color: whitesmoke;
+}

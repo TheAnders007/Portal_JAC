@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "cartaz": "garotasDoRadio",
+    "titulo": "Garotas do Rádio",
+    "turma": "P4 de Química",
+    "notaTotal": "98.4",
+    "notasCriterios": [
+      { "nome": "Adequação à Trama", "nota": 20 },
+      { "nome": "Criatividade", "nota": 24.8 },
+      { "nome": "Concepção Cênica", "nota": 24.3 },
+      { "nome": "Execução Artística", "nota": 29.2 }
+    ]
+  },
+  {
+    "id": 2,
+    "cartaz": "euNaoPediPraNascer",
+    "titulo": "Eu Não Pedi pra Nascer",
+    "turma": "P4 de Informática",
+    "notaTotal": "98.2",
+    "notasCriterios": [
+      { "nome": "Adequação à Trama", "nota": 19.8 },
+      { "nome": "Criatividade", "nota": 24.5 },
+      { "nome": "Concepção Cênica", "nota": 24.7 },
+      { "nome": "Execução Artística", "nota": 29.2 }
+    ]
+  }
+]
