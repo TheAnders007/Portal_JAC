@@ -1,4 +1,4 @@
-import HeaderInicial from "../components/HeaderInicial/HeaderInicial";
+import HeaderInicial from "../components/Header/HeaderInicial";
 import Card from "../components/Card/Card"
 import cardRanking from "../assets/cardRanking.png";
 import cardAvaliar from "../assets/cardAvaliar.png";

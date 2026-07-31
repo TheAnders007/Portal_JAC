@@ -3,6 +3,7 @@ import rankingData from "../rankingData.json"
 import garotasDoRadio from "../assets/cartazes/garotasDoRadio.png";
 import euNaoPediPraNascer from "../assets/cartazes/euNaoPediPraNascer.png"
 import { useEffect, useState } from "react";
+import HeaderGeral from "../components/Header/HeaderGeral";
 
 function Ranking() {
     const [rankingPecas, setRankingPecas] = useState(() => rankingData.map((peca) => ({ ...peca, estaAberto: false })));
@@ -25,12 +26,13 @@ function Ranking() {
 
     return (
         <>
-            <h2> Ranking </h2>
+            <HeaderGeral/>
 
             <main style={{ padding: "24px" }}>
+                <h2> Classificação </h2>
                 {rankingPecas.map((pecaDados) => {
                     return (
-                        <div style={{ border: "2px solid #e5e5e5", borderRadius: "8px", overflow: "hidden" }}>
+                        <div onClick={() => toqueChevron(pecaDados.id)} style={{ border: "2px solid #e5e5e5", borderRadius: "8px", overflow: "hidden", marginBottom: "24px" }}>
                             <Summary>
                                 <div style={{ display: "flex", alignItems: "center" }}>
                                     <img src={imagensCartaz[pecaDados.cartaz]}></img>
@@ -43,7 +45,7 @@ function Ranking() {
                                     </InfosPecaCard>
                                 </div>
 
-                                <BtnChevron onClick={() => toqueChevron(pecaDados.id)}>
+                                <BtnChevron>
                                     <span className="material-symbols-outlined"> {pecaDados.estaAberto ? "keyboard_arrow_up" : "keyboard_arrow_down"} </span>
                                 </BtnChevron>
                             </Summary>

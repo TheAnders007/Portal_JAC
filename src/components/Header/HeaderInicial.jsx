@@ -1,4 +1,4 @@
-import { HeaderContainer, FotoPerfil } from "./HeaderInicial.styles";
+import { HeaderContainer, FotoPerfil } from "./Header.styles";
 import cores from "../../theme";
 import fotoAnderson from "../../assets/fotos/equipe/anderson.jpg"
 
