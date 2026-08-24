@@ -8,11 +8,11 @@ function Splash(){
             <div className = "blob blob1"> </div>
             <div className = "blob blob2"> </div>
             <div className = "blob blob3"> </div>
-            <img src={logo} alt="Logo da JAC" className="logo w-[250px] md:w-[300px]"></img>
+            <img src={logo} alt="Logo da JAC" className="logo w-[200px] md:w-[300px]"></img>
 
-            <div className="texto">
+            <div className="texto pt-[80px] pb-[100px]">
                 <h1 className="tituloSplash"> Portal JAC </h1>
-                <span> Juventude, arte e ciência se encontram para transformar ideias em conhecimento. </span>
+                <span className='text-[12px] md:text-[16px]'> Juventude, arte e ciência se encontram para transformar ideias em conhecimento. </span>
             </div>
 
             
